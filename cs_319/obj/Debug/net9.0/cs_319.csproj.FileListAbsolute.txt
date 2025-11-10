@@ -1,0 +1,14 @@
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/bin/Debug/net9.0/cs_319
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/bin/Debug/net9.0/cs_319.deps.json
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/bin/Debug/net9.0/cs_319.runtimeconfig.json
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/bin/Debug/net9.0/cs_319.dll
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/bin/Debug/net9.0/cs_319.pdb
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.AssemblyInfoInputs.cache
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.AssemblyInfo.cs
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.csproj.CoreCompileInputs.cache
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.dll
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/refint/cs_319.dll
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.pdb
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/cs_319.genruntimeconfig.cache
+/Users/adoppp/Documents/GitHub/cs_319/cs_319/obj/Debug/net9.0/ref/cs_319.dll
